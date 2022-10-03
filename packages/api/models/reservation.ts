@@ -12,6 +12,8 @@ function model({ slug }: { slug?: number } = {}) {
     listing: {
       id: faker.database.mongodbObjectId(),
     },
+    from: faker.date.future(),
+    to: faker.date.future(),
     status: faker.helpers.arrayElements(["active", "cancelled", "archived"], 1),
     createdAt: faker.date.past(),
     slug: slug || faker.lorem.slug(),
