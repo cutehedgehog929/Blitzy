@@ -1,9 +1,9 @@
 import { AzureFunction, Context, HttpRequest } from "@azure/functions";
-import { getListingBySlugMock } from "../models/listings";
+import { getListingBySlugMock } from "../models/listing";
 
 const data = async ({ slug }: { slug: number }) => await getListingBySlugMock({ slug });
 
-const getListings: AzureFunction = async function (context: Context, req: HttpRequest): Promise<void> {
+const getListingBySlug: AzureFunction = async function (context: Context, req: HttpRequest): Promise<void> {
   const slug = Number(req.params.slug) || 0;
 
   const model = await data({ slug });
@@ -22,4 +22,4 @@ const getListings: AzureFunction = async function (context: Context, req: HttpRe
   }
 };
 
-export default getListings;
+export default getListingBySlug;
