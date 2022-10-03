@@ -1,5 +1,5 @@
 import { AzureFunction, Context, HttpRequest } from "@azure/functions";
-import { getListingsMock } from "../models/listings";
+import { getListingsMock } from "../models/listing";
 
 const data = async ({ offset, limit }: { offset: number; limit: number }) => await getListingsMock({ offset, limit });
 
