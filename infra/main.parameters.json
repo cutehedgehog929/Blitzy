@@ -25,6 +25,15 @@
     },
     "appKeys": {
       "value": "$(secretOrRandomPassword)"
+    },
+    "stripePublicKey": {
+      "value": "${STRIPE_PUBLIC_KEY}"
+    },
+    "stripeSecretKey": {
+      "value": "${STRIPE_SECRET_KEY}"
+    },
+    "stripeWebhookSecret": {
+      "value": "${STRIPE_WEBHOOK_SECRET}"
     }
   }
 }
