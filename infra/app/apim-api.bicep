@@ -37,7 +37,7 @@ resource restApi 'Microsoft.ApiManagement/service/apis@2021-12-01-preview' = {
     type: 'http'
     format: 'openapi'
     serviceUrl: apiBackendUrl
-    value: loadTextContent('openapi.yaml')
+    value: loadTextContent('../../packages/api/openapi.yaml')
   }
 }
 
@@ -88,6 +88,19 @@ resource apiDiagnostics 'Microsoft.ApiManagement/service/apis/diagnostics@2021-1
       samplingType: 'fixed'
     }
     verbosity: 'verbose'
+  }
+}
+
+resource apimProduct 'Microsoft.ApiManagement/service/products@2022-08-01' = {
+  name: 'apim-api-product'
+  parent: apimService
+  properties: {
+    description: 'Contoso public APIs'
+    displayName: 'Contoso public APIs'
+    state: 'published'
+    subscriptionRequired: false
+    approvalRequired: false
+    subscriptionsLimit: 1
   }
 }
 
