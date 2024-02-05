@@ -8,7 +8,7 @@ It will also instruct you how to deploy it to [Azure Static Web Apps](https://le
 
 ## Prerequisites
 
-**IMPORTANT: THIS SCENARIO IS TIGHTLY COUPLED WITH SCENARIO 3. SOME PARTS OF THIS APP MAY NOT WORK AS EXPECTED IF YOU DON'T FOLLOW THE INSTRUCTIONS IN SCENARIO 3.**
+**IMPORTANT: THIS SCENARIO IS TIGHTLY COUPLED WITH SCENARIO 1. SOME PARTS OF THIS APP MAY NOT WORK AS EXPECTED IF YOU DON'T FOLLOW THE INSTRUCTIONS IN SCENARIO 1.**
 
 In order to start the development server for local development or locally browsing the portal site, the following technologies must be installed in your computer:
 
